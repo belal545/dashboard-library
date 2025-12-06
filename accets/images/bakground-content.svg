@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="459" height="300" viewBox="0 0 459 300" preserveAspectRatio="none">
+            <!-- https://grabient.com/HQJgjAnANMCsDM8YQBzWJA7MsA2Gm8ALDGLNqCijONiHLiUcJmNfHLAAxQC0XGeGBi4QJMMETpUEIA?angle=45 -->
+            <defs>
+              <linearGradient id="gradient" x1="0.146" y1="0.854" x2="0.854" y2="0.146">
+        <stop offset="0.000" stop-color="#004069" /><stop offset="0.083" stop-color="#005d6f" /><stop offset="0.167" stop-color="#007a77" /><stop offset="0.250" stop-color="#009782" /><stop offset="0.333" stop-color="#00b18e" /><stop offset="0.417" stop-color="#03c99c" /><stop offset="0.500" stop-color="#05dcac" /><stop offset="0.583" stop-color="#08ebbd" /><stop offset="0.667" stop-color="#0bf5ce" /><stop offset="0.750" stop-color="#0ff8e0" /><stop offset="0.833" stop-color="#12f6f1" /><stop offset="0.917" stop-color="#16eeff" /><stop offset="1.000" stop-color="#19e0ff" />
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="459" height="300" fill="url(#gradient)" />
+          </svg>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="accets/css/bootstrap.css">
+  <link rel="stylesheet" href="accets/css/myclasses.css">
+  <link rel="stylesheet" href="accets/css/style.css">
+  <script>
+    window.onload = function () {
+      setTimeout(function () {
+
+        document.getElementById("lodar").style.display = "none"
+      }, 700);
+
+
+    };
+  </script>
+</head>
+
+<body>
+  <div class="" id="lodar">
+    <img width="100px" src="accets/images/loading-bar_12373425.png" alt="">
+  </div>
+
+
+  <div class="main-warapper">
+    <nav class="fixed-top">
+      <header class="header d-flex justify-content-between py-1">
+        <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a href="/">لوحة تحكم مكتبة</a>
+          </div>
+          <div class="px-3 open-sidebar">
+            <a href="#"><i id="sidebar-toggle" class="fa-solid fa-chart-bar fs-5"></i></a>
+          </div>
+          <form action="" class="d-none d-md-block">
+            <input type=" text" class="form-control" placeholder="ابحث؟">
+          </form>
+        </div>
+
+
+
+
+        <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+
+
+            <div class="messages-container position-relative " id="messages-container">
+              <i class="fa-regular fa-envelope "></i>
+              <ul class="messages-area position-absolute text-center " id="messages-area">
+                <div class="message-header">
+                  <h5>أحدث الرسائل </h5>
+                </div>
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-message gap-2">
+                    <img width="40px" src="accets/images/message-avatar1.png" alt="">
+                    <h6>محمد منير</h6>
+             
+                  </div>
+                     
+                  <i class="fa-solid fa-paper-plane"></i>
+                </li>
+                <li class="d-flex align-items-center justify-content-between ">
+                  <div class="d-flex item-message gap-2">
+                    <img width="40px" src="accets/images/message-avatar1.png" alt="">
+                    <h6>إبراهيم المحمد</h6>
+                       
+                  </div>
+                   
+                  <i class="fa-solid fa-paper-plane"></i>
+                </li>
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-message gap-2">
+                    <img width="40px" src="accets/images/message-avatar1.png" alt="">
+                    <h6>أحمد اليوسف</h6>
+                       
+                  </div>
+
+                  <i class="fa-solid fa-paper-plane"></i>
+                </li>
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-message gap-2">
+                    <img width="40px" src="accets/images/message-avatar1.png" alt="">
+                    <h6>أسعد روحان</h6>
+
+                  </div>
+
+                  <i class="fa-solid fa-paper-plane"></i>
+                </li>
+                <a href=""> كل الرسائل</a>
+              </ul>
+            </div>
+
+
+
+
+            <a class="position-relative bell" href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+          </div>
+          <div class="avatar">
+            <img src="accets/images/avatar.avif" alt="">
+          </div>
+          <a data-bs-toggle="offcanvas" href="#users-online"><i class="fa-solid fa-bars-staggered active-users"></i></a>
+        </div>
+      </header>
+    </nav>
+    <div id="sidebar" class="sidebar ">
+      <div class="profile">
+        <img width="90px" src="accets/images/avatar.avif" alt="">
+        <h3>بلال العلي</h3>
+      </div>
+      <ul class="ul-sidebar">
+        <li class="mb-2 ">
+          <i class="fa-solid fa-house-user fs-5"></i>
+          <a class="m-r-10 " href="/">الرئيسية</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-book-open fs-5"></i>
+          <a class="m-r-10 " href="books.html">الكتب</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-user-pen fs-5"></i>
+          <a class="m-r-10 " href="">المؤلفون</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-users fs-5"></i>
+          <a class="m-r-10 " href="">المستخدمون</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-arrow-up-right-from-square fs-5"></i>
+          <a class="m-r-10 " href="">الاستعارات</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-arrow-down-short-wide fs-5"></i>
+          <a class="m-r-10 " href="">الإرجاع</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-layer-group fs-5"></i>
+          <a class="m-r-10 " href="">التصنيفات</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-chart-bar fs-5"></i>
+          <a class="m-r-10 " href="">الإحصائيات</a>
+        </li>
+        <li class="mb-2 d">
+          <i class="fa-solid fa-gear fs-5"></i>
+          <a class="m-r-10 " href="">الإعدادات</a>
+        </li>
+        <li class="mb-2 d">
+        <i class="fa-solid fa-blog"></i>
+          <a class="m-r-10 " href="blog.html">المدونة</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-right-from-bracket fs-5"></i>
+          <a class="m-r-10 " href="">تسجيل الخروج</a>
+        </li>
+
+      </ul>
+    </div>
+    <div id="content" class="content p-3">
+      <div class="inner-content ">
+        <div class="container-fluid">
+          <div class="row gap-2 flex-wrap flex-md-nowrap">
+            <div class="col-md-3 stat stat1-color flex-shrink-1">
+              <div>
+                <h3 class="mb-3"> زوار المكتبة</h3>
+                <h4> 1,245 زائر </h4>
+                <p class="text-white">خلال هذا الشهر</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-users fs-1"></i>
+              </div>
+            </div>
+            <div class="col-md-3 stat stat2-color  flex-shrink-1">
+              <div>
+                <h3 class="mb-3"> نسبة استعارة الكتب</h3>
+                <h4>27%</h4>
+                <p class="text-white">من إجمالي الزوار</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-chart-column fs-1"></i>
+              </div>
+            </div>
+            <div class="col-md-3 stat stat3-color  flex-shrink-1">
+              <div>
+                <h3 class="mb-3"> خطة العمل الشهرية</h3>
+                <h4>18 مهمة</h4>
+                <p class="text-white">تم إنجاز 11 مهمة</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-list-check fs-1"></i>
+              </div>
+            </div>
+            <div class="col-md-3 stat stat4-color  flex-shrink-1">
+              <div>
+                <h3 class="mb-3"> إجمالي الاستعارات</h3>
+                <h4>842 كتاب</h4>
+                <p class="text-white">خلال شهر نوفمبر</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-book-atlas fs-1"></i>
+              </div>
+            </div>
+
+          </div>
+          <div class="row mt-4 chart-mobile ">
+            <div class="col-md-6 mb-3 b-p-r-0 ">
+              <div class="card">
+                <p class="text-center mt-2 fw-bold"> جدول توضيحي لنسبة الزوار على مدار العام </p>
+                <div id="chart">
+
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 b-p-l-0 chart-mobile ">
+              <div class="card">
+                <p class="text-center mt-2 fw-bold">نسبة الأرباح الشهرية</p>
+                <div id="chart1">
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- start offcanvas  -->
+  <!-- لعرض الزوار في اللائحة  -->
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين النشطين</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="alert alert-success">
+        <h5 class=""> النشطون حالياً</h5>
+      </div>
+      <div class="item-user-menu d-flex mb-3">
+        <div class="avatar-info d-flex align-items-center position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success user-grow" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="100px" src="accets/images/avatar.avif" alt="image-user">
+          <h4>محمد العماد</h4>
+
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-user-menu d-flex mb-3">
+        <div class="avatar-info d-flex align-items-center position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success user-grow" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="100px" src="accets/images/avatar.avif" alt="image-user">
+          <h4>يوسف السامي</h4>
+
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-user-menu d-flex mb-3">
+        <div class="avatar-info d-flex align-items-center position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success user-grow" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="100px" src="accets/images/avatar.avif" alt="image-user">
+          <h4>أحمد الحسين</h4>
+
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-user-menu d-flex mb-3">
+        <div class="avatar-info d-flex align-items-center position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success user-grow" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="100px" src="accets/images/avatar.avif" alt="image-user">
+          <h4>حسام عليوي</h4>
+
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end offcanvas  -->
+
+
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="accets/js/charts.js"></script>
+  <script src="accets/js/bootstrap.js"></script>
+  <script src="accets/js/script.js"></script>
+</body>
+
+</html>

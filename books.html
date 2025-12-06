@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>users</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="accets/css/bootstrap.css">
+    <link rel="stylesheet" href="accets/css/myclasses.css">
+    <link rel="stylesheet" href="accets/css/style.css">
+</head>
+<body>
+    
+
+<div class="main-warapper">
+    <nav class="fixed-top">
+        <header class="header d-flex justify-content-between py-1">
+       <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a href="/">لوحة تحكم مكتبة</a>
+          </div>
+         <div class="px-3 open-sidebar">
+           <a href="#"><i id="sidebar-toggle" class="fa-solid fa-chart-bar fs-5"></i></a>
+         </div>
+          <form action="" class="d-none d-md-block">
+            <input type=" text" class="form-control" placeholder="ابحث؟">
+          </form>
+       </div>
+
+
+
+
+
+       <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+            <a href=""><i class="fa-regular fa-envelope"></i></a>
+            <a class="position-relative bell" href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+          </div>
+          <div class="avatar">
+            <img  src="accets/images/avatar.avif" alt="">
+          </div>
+           <a href=""><i class="fa-solid fa-bars-staggered active-users"></i></a>
+       </div>
+        </header>
+    </nav>
+    <div id="sidebar" class="sidebar ">
+      <div class="profile">
+        <img width="90px" src="accets/images/avatar.avif" alt="">
+        <h3>بلال العلي</h3>
+      </div>
+      <ul class="ul-sidebar">
+        <li class="mb-2">
+          <i class="fa-solid fa-house-user fs-5"></i>
+          <a class="m-r-10 " href="/">الرئيسية</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-book-open fs-5"></i>
+          <a class="m-r-10 " href="">الكتب</a>
+        </li>
+        <li class="mb-2">
+        <i class="fa-solid fa-user-pen fs-5"></i>
+          <a class="m-r-10 " href="">المؤلفون</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-users fs-5"></i>
+          <a class="m-r-10 " href="">المستخدمون</a>
+        </li>
+        <li class="mb-2">
+     <i class="fa-solid fa-arrow-up-right-from-square fs-5"></i>
+          <a class="m-r-10 " href="">الاستعارات</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-arrow-down-short-wide fs-5"></i>
+          <a class="m-r-10 " href="">الإرجاع</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-layer-group fs-5"></i>
+          <a class="m-r-10 " href="">التصنيفات</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-chart-bar fs-5"></i>
+          <a class="m-r-10 " href="">الإحصائيات</a>
+        </li>
+        <li class="mb-2 d">
+        <i class="fa-solid fa-gear fs-5"></i>
+          <a class="m-r-10 " href="">الإعدادات</a>
+        </li>
+         <li class="mb-2 d">
+        <i class="fa-solid fa-blog"></i>
+          <a class="m-r-10 " href="blog.html">المدونة</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-right-from-bracket fs-5"></i>
+          <a class="m-r-10 " href="">تسجيل الخروج</a>
+        </li>
+        
+      </ul>
+    </div>
+    <div id="content" class="content p-3">
+     <div class="inner-content ">
+      <div class="container-fluid">
+       <h4 class="mb-3">جميع الكتب</h4>
+       <div class="row">
+        <div class="col">
+            <div class="card p-3">
+                
+                <button type="button" class="btn btn-primary my-2" data-bs-toggle="modal" data-bs-target="#add-books">
+  إضافة كتاب جديد
+</button>
+                <table id="example" class="table table-hover table-striped display">
+  <thead>
+    <tr >
+      <th   scope="col">الرقم</th>
+      <th  scope="col">عنوان الكتاب</th>
+      <th   scope="col">اسم المؤلف</th>
+      <th   scope="col">التصنيف</th>
+      <th  scope="col">كود الكتاب</th>
+      <th  scope="col"> الحالة</th>
+      <th class="" scope="col">العمليات</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th  scope="row">0</th>
+      <td> ماتبقى لنا </td>
+     <td>غسان كنفاني</td>
+      <td>رواية فلسطينية</td>
+      <td> BK-0000</td>
+      
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+    </tr>
+    <tr>
+  <th scope="row">1</th>
+  <td>البحث عن الزمن المفقود</td>
+  <td>مارسيل بروست</td>
+  <td>رواية عالمية</td>
+  <td>BK-0001</td>
+  <td>
+    <div style="width: 10px; height: 10px;" class="spinner-grow text-danger" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+    غير متوفر
+  </td>
+  <td>
+       
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">حذف</a></li>
+    <li><a class="dropdown-item" href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" href="#">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+  </td>
+</tr>
+<tr>
+  <th scope="row">2</th>
+  <td>الجريمة والعقاب</td>
+  <td>فيودور دوستويفسكي</td>
+  <td>رواية</td>
+  <td>BK-0002</td>
+  <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+</tr>
+<tr>
+  <th scope="row">3</th>
+  <td>الأوديسة</td>
+  <td>هوميروس</td>
+  <td>أدب كلاسيكي</td>
+  <td>BK-0003</td>
+  
+   <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">4</th>
+  <td>الإلياذة</td>
+  <td>هوميروس</td>
+  <td>أدب كلاسيكي</td>
+  <td>BK-0004</td>
+ 
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">5</th>
+  <td>الأمير</td>
+  <td>ميكافيللي</td>
+  <td>فلسفة سياسية</td>
+  <td>BK-0005</td>
+ 
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+ 
+</tr>
+<tr>
+  <th scope="row">6</th>
+  <td>هكذا تكلم زرادشت</td>
+  <td>فريدريك نيتشه</td>
+  <td>فلسفة</td>
+  <td>BK-0006</td>
+  
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">7</th>
+  <td>فلسفة الحياة </td>
+  <td>ناسين لوبر</td>
+  <td>شعر أدبي</td>
+  <td>BK-0007</td>
+  
+     <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">8</th>
+  <td>الأخوة كارامازوف</td>
+  <td>دوستويفسكي</td>
+  <td>رواية</td>
+  <td>BK-0008</td>
+  
+     <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+
+</tr>
+<tr>
+  <th scope="row">9</th>
+  <td>1984</td>
+  <td>جورج أورويل</td>
+  <td>رواية ديستوبية</td>
+  <td>BK-0009</td>
+  
+   <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">10</th>
+  <td>مئة عام من العزلة</td>
+  <td>غابرييل غارسيا ماركيز</td>
+  <td>رواية</td>
+  <td>BK-0010</td>
+
+   <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+
+</tr>
+<tr>
+  <th scope="row">11</th>
+  <td>الطاعون</td>
+  <td>ألبير كامو</td>
+  <td>رواية فلسفية</td>
+  <td>BK-0011</td>
+   <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+  <td>
+     
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">حذف</a></li>
+    <li><a class="dropdown-item" href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" href="#">  تعديل</a></li>
+    
+  </ul>
+</div>
+  
+    </td>
+</tr>
+<tr>
+  <th scope="row">12</th>
+  <td>الغريب</td>
+  <td>ألبير كامو</td>
+  <td>رواية فلسفية</td>
+  <td>BK-0012</td>
+  
+     <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-danger" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        غير متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">13</th>
+  <td>الحرب والسلام</td>
+  <td>ليو تولستوي</td>
+  <td>رواية تاريخية</td>
+  <td>BK-0013</td>
+  
+   <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-danger" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        غير متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">14</th>
+  <td>آنا كارنينا</td>
+  <td>ليو تولستوي</td>
+  <td>رواية</td>
+  <td>BK-0014</td>
+  
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+<tr>
+  <th scope="row">15</th>
+  <td>فن اللامبالاه</td>
+  <td>مارك مانسون</td>
+  <td>تطوير ذات</td>
+  <td>BK-0015</td>
+  
+      <td>
+        <div style="width: 10px; height: 10px;" class="spinner-grow text-danger" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+        غير متوفر</td>
+      <td> 
+    
+        <div class="dropdown">
+  <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    كل العمليات
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" data-bs-toggle="modal" href="#delate-books">حذف</a></li>
+    <li><a class="dropdown-item"  href="#"> التفاصيل</a></li>
+    <li><a class="dropdown-item" data-bs-toggle="modal"  href="#edit-books">  تعديل</a></li>
+    
+  </ul>
+</div>
+      
+      </td>
+  
+</tr>
+
+
+   
+  </tbody>
+</table>
+            </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+</div>
+
+ <!--start add books  -->
+<div class="modal fade" id="add-books" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">إضافة كتاب</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      <form>
+    <div class="row">
+      <div class="mb-3 col">
+    <label class="form-label">اسم الكتاب</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم الكتاب بالكامل" >
+   
+  </div>
+      <div class="mb-3 col">
+    <label class="form-label">اسم المؤلف</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم المؤلف بالكامل" >
+   
+  </div>
+ 
+    </div>
+     <div class="row">
+       <div class="mb-3 col">
+    <label class="form-label">صنف الكتاب</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم الصنف " >
+   
+  </div>
+ <div class="mb-3 col">
+    <label for="exampleInputPassword1" class="form-label">كود الكتاب</label>
+    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="كود الكتاب الصحيح">
+  </div>
+     </div>
+   <div>
+    <label for="exampleInputPassword1" class="form-label">نبذة عن الكتاب</label>
+    <textarea  class="form-control" name="" id=""></textarea>
+   </div>
+   <div class="mb-3">
+  <label for="formFile" class="form-label">تحميل الكتاب</label>
+  <input class="form-control" type="file" id="formFile">
+</div>
+
+
+</form>
+
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-success">حفظ البيانات </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- end add books  -->
+
+ <!--بدء تعديل الكتاب  -->
+<div class="modal fade" id="edit-books" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">تعديل بيانات الكتاب</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      <form>
+    <div class="row">
+      <div class="mb-3 col">
+    <label class="form-label">اسم الكتاب</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم الكتاب بالكامل" value="ماتبقى لنا" >
+   
+  </div>
+      <div class="mb-3 col">
+    <label class="form-label">اسم المؤلف</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم المؤلف بالكامل" value="غسان كنفاني" >
+   
+  </div>
+ 
+    </div>
+     <div class="row">
+       <div class="mb-3 col">
+    <label class="form-label">صنف الكتاب</label>
+    <input type="text" class="form-control" id="exampleInputEmail1"  placeholder="اسم الصنف " value="رواية فلسطينية" >
+   
+  </div>
+ <div class="mb-3 col">
+    <label for="exampleInputPassword1" class="form-label">كود الكتاب</label>
+    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="كود الكتاب الصحيح" value="BK-0000">
+  </div>
+     </div>
+   <div>
+    <label for="exampleInputPassword1" class="form-label">نبذة عن الكتاب</label>
+    <textarea  class="form-control" name="" id=""></textarea>
+   </div>
+   <div class="mb-3">
+  <label for="formFile" class="form-label">تحميل الكتاب</label>
+  <input class="form-control" type="file" id="formFile">
+</div>
+
+
+</form>
+
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-success">تعديل البيانات </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- نهاية تعديل كتاب  -->
+
+ <!--بدء حذف الكتاب  -->
+<div class="modal fade" id="delate-books" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog ">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel"> حذف الكتاب</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      <form>
+   <div class="alert alert-danger">
+      هل تريد حذف الكتاب
+   </div>
+ 
+<div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-success">حذف البيانات </button>
+      </div>
+</form>
+
+
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+ <!-- نهاية حذف كتاب  -->
+
+
+
+<script src="accets/js/datatables.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script src="accets/js/charts.js"></script>
+    <script src="accets/js/bootstrap.js"></script>
+    <script src="accets/js/script.js"></script>
+    <script src="accets/js/responsive.js"></script>
+</body>
+</html>

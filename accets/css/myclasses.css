@@ -1,0 +1,39 @@
+ /* start margin  */
+
+.m-r-5 {
+    margin-right: 10px;
+}
+.m-r-10 {
+    margin-right: 10px;
+}
+.m-r-15 {
+    margin-right: 10px;
+}
+.m-r-20 {
+    margin-right: 10px;
+}
+.m-r-25 {
+    margin-right: 10px;
+}
+.m-r-30 {
+    margin-right: 10px;
+}
+/* end margin  */
+
+/* start padding  */
+.b-p-r-0 {
+    padding-right: 0;
+}
+.b-p-l-0 {
+    padding-left: 0;
+}
+/* end padding  */
+
+/* start flex  */
+ .b-flex-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+/* end flex  */

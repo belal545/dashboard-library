@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="accets/css/bootstrap.css">
+    <link rel="stylesheet" href="accets/css/myclasses.css">
+    <link rel="stylesheet" href="accets/css/style.css">
+</head>
+<body>
+    
+
+<div class="main-warapper">
+    <nav class="fixed-top">
+        <header class="header d-flex justify-content-between py-1">
+       <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a href="/">لوحة تحكم مكتبة</a>
+          </div>
+         <div class="px-3 open-sidebar">
+           <a href="#"><i id="sidebar-toggle" class="fa-solid fa-chart-bar fs-5"></i></a>
+         </div>
+          <form action="" class="d-none d-md-block">
+            <input type=" text" class="form-control" placeholder="ابحث؟">
+          </form>
+       </div>
+
+
+
+
+
+       <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+            <a href=""><i class="fa-regular fa-envelope"></i></a>
+            <a class="position-relative bell" href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+          </div>
+          <div class="avatar">
+            <img  src="accets/images/avatar.avif" alt="">
+          </div>
+           <a href=""><i class="fa-solid fa-bars-staggered active-users"></i></a>
+       </div>
+        </header>
+    </nav>
+    <div id="sidebar" class="sidebar ">
+      <div class="profile">
+        <img width="90px" src="accets/images/avatar.avif" alt="">
+        <h3>بلال العلي</h3>
+      </div>
+      <ul class="ul-sidebar">
+        <li class="mb-2 ">
+          <i class="fa-solid fa-house-user fs-5"></i>
+          <a class="m-r-10 " href="/">الرئيسية</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-book-open fs-5"></i>
+          <a class="m-r-10 " href="">الكتب</a>
+        </li>
+        <li class="mb-2">
+        <i class="fa-solid fa-user-pen fs-5"></i>
+          <a class="m-r-10 " href="">المؤلفون</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-users fs-5"></i>
+          <a class="m-r-10 " href="">المستخدمون</a>
+        </li>
+        <li class="mb-2">
+     <i class="fa-solid fa-arrow-up-right-from-square fs-5"></i>
+          <a class="m-r-10 " href="">الاستعارات</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-arrow-down-short-wide fs-5"></i>
+          <a class="m-r-10 " href="">الإرجاع</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-layer-group fs-5"></i>
+          <a class="m-r-10 " href="">التصنيفات</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-chart-bar fs-5"></i>
+          <a class="m-r-10 " href="">الإحصائيات</a>
+        </li>
+        <li class="mb-2 d">
+        <i class="fa-solid fa-gear fs-5"></i>
+          <a class="m-r-10 " href="">الإعدادات</a>
+        </li>
+        <li class="mb-2 d">
+        <i class="fa-solid fa-blog"></i>
+          <a class="m-r-10 " href="">المدونة</a>
+        </li>
+        <li class="mb-2">
+         <i class="fa-solid fa-right-from-bracket fs-5"></i>
+          <a class="m-r-10 " href="">تسجيل الخروج</a>
+        </li>
+        
+      </ul>
+    </div>
+    <div id="content" class="content p-3">
+     <div class="inner-content ">
+      <div class="container-fluid">
+       <h4>كافة التدوينات</h4>
+       <div class="row">
+        <div class="col">
+            <div class="card p-3">
+                
+                <a href="addbost.html" type="button" class="btn btn-primary my-2" >
+  إضافة تدوينة جديدة
+</a>
+                <table id="example" class="table table-hover table-striped display">
+  <thead>
+    <tr >
+      <th   scope="col">الرقم</th>
+      <th  scope="col">عنوان المقال</th>
+      <th  scope="col">اسم الكاتب</th>
+       <th   scope="col">التصنيف</th>
+      <th   scope="col">تاريخ النشر</th>
+     
+      
+      <th  scope="col"> الحالة</th>
+      <th class="" scope="col">العمليات</th>
+    </tr>
+  </thead>
+ <tbody>
+  <tr>
+    <th scope="row">1</th>
+    <td>الذكاء الاصطناعي ومستقبل التعليم</td>
+    <td>سامي العلي</td>
+    <td>تقنية</td>
+    <td>2025/11/01</td>
+    <td>
+      <div style="width:10px;height:10px;" class="spinner-grow text-success"></div>
+      منشور
+    </td>
+    <td>
+      <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">2</th>
+    <td>أدب المقاومة في فلسطين</td>
+    <td>ليلى خليل</td>
+    <td>ثقافة</td>
+    <td>2025/10/28</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">3</th>
+    <td>تأثير وسائل التواصل على الشباب</td>
+    <td>مروان يوسف</td>
+    <td>اجتماع</td>
+    <td>2025/10/20</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-danger"></div> مسودة</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">4</th>
+    <td>الطاقة المتجددة في العالم العربي</td>
+    <td>هند العطار</td>
+    <td>اقتصاد</td>
+    <td>2025/09/15</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">5</th>
+    <td>السينما السورية بين الماضي والحاضر</td>
+    <td>فادي ناصر</td>
+    <td>فن</td>
+    <td>2025/08/20</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">6</th>
+    <td>المرأة في سوق العمل</td>
+    <td>منى جابر</td>
+    <td>اجتماع</td>
+    <td>2025/08/05</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-danger"></div> مسودة</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">7</th>
+    <td>الصحافة الرقمية وتحدياتها</td>
+    <td>زياد طارق</td>
+    <td>إعلام</td>
+    <td>2025/07/10</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">8</th>
+    <td>الأدب العربي الحديث</td>
+    <td>دينا محمود</td>
+    <td>ثقافة</td>
+    <td>2025/06/05</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">9</th>
+    <td>التعليم الإلكتروني بعد الجائحة</td>
+    <td>حسن عبدو</td>
+    <td>تعليم</td>
+    <td>2025/05/22</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-danger"></div> مسودة</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">10</th>
+    <td>الذكاء العاطفي في القيادة</td>
+    <td>ميساء عادل</td>
+    <td>تنمية بشرية</td>
+    <td>2025/05/12</td>
+  <td><div style="width:10px;height:10px;" class="spinner-grow text-danger"></div> مسودة</td>
+  <td>
+     <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+  </td>
+  </tr>
+  <tr>
+    <th scope="row">11</th>
+    <td>الأمن السيبراني وحماية البيانات</td>
+    <td>طارق حسين</td>
+    <td>تقنية</td>
+    <td>2025/04/01</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row">12</th>
+    <td>الهوية الثقافية في زمن العولمة</td>
+    <td>هبة فؤاد</td>
+    <td>ثقافة</td>
+    <td>2025/03/18</td>
+    <td><div style="width:10px;height:10px;" class="spinner-grow text-success"></div> منشور</td>
+    <td>
+       <div class="dropdown">
+        <a class="btn btn-warning btn-sm dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">كل العمليات</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">حذف</a></li>
+          <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+          <li><a class="dropdown-item" href="#">تعديل</a></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+</tbody>
+
+</table>
+            </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+</div>
+
+
+
+ <!--بدء حذف المقال  -->
+<div class="modal fade" id="delate-books" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog ">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel"> حذف المقال</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      <form>
+   <div class="alert alert-danger">
+      هل تريد حذف المقال
+   </div>
+ 
+<div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+        <button type="button" class="btn btn-success">حذف البيانات </button>
+      </div>
+</form>
+
+
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+ <!-- نهاية حذف مقال  -->
+
+
+
+<script src="accets/js/datatables.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script src="accets/js/charts.js"></script>
+    <script src="accets/js/bootstrap.js"></script>
+    <script src="accets/js/script.js"></script>
+     <script src="accets/js/responsive.js"></script>
+</body>
+</html>
